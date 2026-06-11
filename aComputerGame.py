@@ -28,4 +28,13 @@ while attempts < max_attempts:
             print("hot")
             
     #show remaining lives as hearts
-    
+    remaining_lives = max_attempts - attempts
+    print("Lives left:",end=" ")
+    for i in range (remaining_lives):
+        print("wow!",end=" ")
+        print()
+    else:
+        print("\n game over!")
+        print("the secret number was : ", secret_number)
+        
+     
